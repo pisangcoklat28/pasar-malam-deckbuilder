@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASAR MALAM — Roguelike Deckbuilder Angkringan</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #131a3a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { max-width: 100vw; max-height: 100vh; width: auto; height: auto; display: block; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip: rect(0 0 0 0); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" role="img"
+  aria-label="PASAR MALAM: permainan kartu roguelike. Mbak Rara mendorong gerobak angkringan melewati delapan lapak pasar malam; sajikan makanan dari dek menu sampai pelanggan kenyang, lalu hadapi Lurah Pasar. Klik kartu untuk memainkan, Space untuk selesai giliran, M untuk bisu."></canvas>
+<p id="status" class="sr-only" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
